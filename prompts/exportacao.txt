@@ -1,0 +1,1 @@
+Após revisão, exporte o eBook em formato PDF e adicione todas as imagens geradas na pasta 'assets/'.

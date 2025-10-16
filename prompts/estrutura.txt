@@ -1,0 +1,1 @@
+Estruture o eBook em 13 páginas, incluindo introdução, pilares do DevOps, benefícios, ferramentas, cultura no Brasil, desafios, e conclusão.
